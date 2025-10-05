@@ -1,2 +1,2 @@
-# Gorilla-Tag-Day-Time-Mod
-A Mod Gorilla Tag That Forces The Games Time To Daytime.
+# Gorilla-Tag-BetterDayNight-Mods
+Gorilla Tag Mods The Force Modify The Games Visuals Such As Weather And Time To What The User Wants.
