@@ -1,2 +1,2 @@
-# Gorilla-Tag-BetterDayNight-Mods
-Gorilla Tag Mods The Force Modify The Games Visuals Such As Weather And Time To What The User Wants.
+# Gorilla-Tag-Mods-By-HYLODevGX
+Gorilla Tag Mods For Visuals, Such As Weather, Time, NameTag Mods
